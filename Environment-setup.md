@@ -16,7 +16,7 @@ Follow the steps below to make sure your dev environment is configured
 
 
 **Configuration for project FrontEnd**
-- **Check if a Node version is 8.11.2 or higher**
-- **Execute command **npm install** to install project dependencies**
-- **Execute command **ng version** to verify Angular version installed in your machine. Check if a Angular version is 7.1.4**
-- **Check if a Node version is 6.1.0 or higher**
+* Check if a Node version is 8.11.2 or higher
+Execute command **npm install** to install project dependencies
+Execute command **ng version** to verify Angular version installed in your machine. Check if a Angular version is 7.1.4
+Check if a Node version is 6.1.0 or higher
