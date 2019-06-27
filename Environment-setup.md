@@ -2,14 +2,14 @@ Follow the steps below to make sure your dev environment is configured
 
 - Check if a JDK 1.8 or greater is installed with JAVA_HOME configured appropriately
 - Check if Gradle is installed. If not, do the follow steps:
-  - No terminal do Ubuntu, adicione o repositório onde será encontrado o Gradle para instalação e atualize a lista de pacotes, respectivamente:
+  - In the Ubuntu terminal, add the repository where you will find Gradle for installation and update the list of packages, respectively:
     - sudo add-apt-repository ppa:cwchien/gradle
     - sudo apt-get update
-  - Agora busque a versão mais atual do Gradle para instalarmos:
+  - Now look for the most current version of Gradle to install:
     - sudo apt-cache search gradle
-  - Instale o Gradle com a versão mais recente. Exemplo:
+  - Install Gradle with the latest version. Example:
     - sudo apt-get install gradle-5.4.1
-  - O caminho de instalação do Gradle será como o exemplo abaixo, no qual poderá ser informado nas configurações do projeto no InteliJ:
+  - The Gradle installation path will be as the example below, in which you can be informed in the project settings in InteliJ:
     - /usr/lib/gradle/5.4.1/
 - Install the following IntelliJ plugins
   - **Kotlin**  
