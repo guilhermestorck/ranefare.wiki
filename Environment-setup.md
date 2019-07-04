@@ -16,6 +16,8 @@ Follow the steps below to make sure your dev environment is configured
      Go to Editor > Code style > Kotlin > Imports:
      - Change the option "Top level Symbols" to "Use single name import" 
   - **Cucumber for Kotlin**
+  - **Cucumber for Java**
+  - **Gherkin**
   - **SaveActions**  
      Enable the following options:  
      - Activate Save Actions on save
